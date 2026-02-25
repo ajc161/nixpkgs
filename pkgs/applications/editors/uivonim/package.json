@@ -54,7 +54,7 @@
     "babel-loader": "^8.2.2",
     "babel-plugin-inferno": "^6.2.0",
     "babel-plugin-syntax-jsx": "^6.18.0",
-    "electron": "^12.0.9",
+    "electron": "^35.7.5",
     "electron-devtools-installer": "^3.2.0",
     "fs-extra": "^10.0.0",
     "mocha": "^8.4.0",
@@ -65,7 +65,7 @@
     "ts-unused-exports": "^7.0.3",
     "ttypescript": "^1.5.12",
     "typescript": "^4.2.4",
-    "webpack": "^5.37.1",
+    "webpack": "^5.104.1",
     "webpack-cli": "^4.7.0"
   }
 }
