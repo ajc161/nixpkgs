@@ -66,7 +66,7 @@
     "sass-resources-loader": "^2.2.1",
     "style-loader": "^2.0.0",
     "stylis": "^4.0.7",
-    "svgo": "^2.7.0",
+    "svgo": "^2.8.2",
     "svgo-loader": "^2.2.0",
     "terser-webpack-plugin": "^5.1.1",
     "typescript": "^3.2.2",
