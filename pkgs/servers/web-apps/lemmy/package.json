@@ -44,7 +44,7 @@
     "register-service-worker": "^1.7.2",
     "rxjs": "^7.5.5",
     "sass": "^1.51.0",
-    "serialize-javascript": "^6.0.0",
+    "serialize-javascript": "^7.0.5",
     "tippy.js": "^6.3.7",
     "toastify-js": "^1.11.2",
     "tributejs": "^5.1.3",
