@@ -24,7 +24,7 @@
     "file-type": "16.5.3",
     "inversify": "5.1.1",
     "js-yaml": "4.1.0",
-    "lodash": "4.17.21",
+    "lodash": "4.18.1",
     "log4js": "6.3.0",
     "minimist": "1.2.5",
     "mirakurun": "3.9.0-beta.26",
